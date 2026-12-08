@@ -181,3 +181,4 @@ up to date at the end of every milestone.
   timer and close kept.
 - **Sensor values are not dated** by the API: published as read (fresh by the
   time of the request), a limit said in the docs.
+- 2026-12-08 — Logo: permitted; https://getguardian.com/ header logo (/images/site/logo.png, copied as is to assets/logo.png; elexa.co is a parked lander); https://getguardian.com/terms read: only a general 'no license conferred' trademark clause, no express ban on naming the product; holder read in the footer: © 2026 Elexa Consumer Products, Inc. ('Guardian by Elexa is a registered trademark').

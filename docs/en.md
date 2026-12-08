@@ -155,3 +155,5 @@ never sooner than the refresh interval.
 - No firmware update, Wi-Fi setup, pairing, reboot or factory reset from
   Gladys: use the Guardian app.
 - The API has no authentication (see above).
+
+Guardian by Elexa and its logo are trademarks of Elexa Consumer Products, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Elexa Consumer Products, Inc..

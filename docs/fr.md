@@ -166,3 +166,5 @@ contrôleur une fois, jamais avant l'intervalle de rafraîchissement.
 - Ni mise à jour du firmware, ni réglage Wi-Fi, ni appairage, ni redémarrage,
   ni remise à zéro depuis Gladys : utilisez l'application Guardian.
 - L'API n'a pas d'authentification (voir plus haut) : pas de mot de passe.
+
+Guardian by Elexa et son logo sont des marques d'Elexa Consumer Products, Inc.. Cette intégration est non officielle, sans lien avec Elexa Consumer Products, Inc. ni approuvée par Elexa Consumer Products, Inc..

@@ -54,3 +54,5 @@ of gladys-rainmachine, by the same author, under the same Apache License 2.0.
 
 `test/kit/` holds files of gladys-testkit (commit `f8f5301`), Apache License
 2.0, by the same author: the virtual and real clocks of the tests.
+
+Guardian by Elexa and its logo are trademarks of Elexa Consumer Products, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Elexa Consumer Products, Inc..
